@@ -1,0 +1,15 @@
+:root {
+    --brand :#1f3a5f;
+    --accent : #2f80c0;
+    --bg : #f5f7fa;
+}
+body {
+    background: var(--bg);
+}
+.app-navbar{background: var(--brand);}
+.app-footer{background: var(--brand);color: #fff;}
+.skip-link {
+    position: absolute;left: -999px; top: 0;
+    background: #fff;padding: .5rem 1rem;
+}
+.skip-link:focus{left:0;z-index: 1000;}
